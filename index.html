@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexWeb Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Anton&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+background:#050505;
+font-family:'Poppins',sans-serif;
+color:white;
+overflow-x:hidden;
+}
+header{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400');
+background-size:cover;
+background-position:center;
+}
+.hero h1{
+font-family:'Anton',sans-serif;
+font-size:65px;
+line-height:1;
+margin-bottom:20px;
+}
+.green{color:#39ff14;}
+.hero p{
+max-width:650px;
+margin:auto;
+font-size:20px;
+color:#cfcfcf;
+margin-bottom:35px;
+}
+.btn{
+display:inline-block;
+padding:16px 38px;
+background:#39ff14;
+color:black;
+text-decoration:none;
+font-weight:700;
+border-radius:15px;
+box-shadow:0 0 20px #39ff14;
+}
+section{
+padding:90px 20px;
+max-width:1200px;
+margin:auto;
+}
+.title{
+text-align:center;
+font-size:45px;
+font-family:'Anton',sans-serif;
+margin-bottom:50px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px;
+}
+.card{
+background:#101010;
+padding:35px;
+border-radius:25px;
+border:1px solid #1e1e1e;
+box-shadow:0 0 20px rgba(57,255,20,.08);
+text-align:center;
+}
+.card h3{
+color:#39ff14;
+margin-bottom:15px;
+font-size:24px;
+}
+.card p{color:#bdbdbd;}
+.price{
+font-size:50px;
+font-weight:700;
+margin:20px 0;
+color:#39ff14;
+}
+.contact{
+background:#0d0d0d;
+border-radius:30px;
+padding:70px 25px;
+text-align:center;
+}
+.contact p{
+color:#bfbfbf;
+margin:20px 0 35px;
+}
+footer{
+padding:35px;
+text-align:center;
+color:#777;
+font-size:14px;
+}
+@media(max-width:700px){
+.hero h1{font-size:45px;}
+.title{font-size:35px;}
+.price{font-size:40px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>CREAMOS <span class="green">PÁGINAS WEB</span></h1>
+<p>Diseños modernos y profesionales para negocios y emprendedores.</p>
+<a href="#" class="btn">CONTACTAR</a>
+</div>
+</header>
+
+<section>
+<h2 class="title">SERVICIOS</h2>
+
+<div class="grid">
+<div class="card">
+<h3>💻 Diseño Web</h3>
+<p>Páginas modernas y profesionales.</p>
+</div>
+
+<div class="card">
+<h3>🛒 Tiendas Online</h3>
+<p>Vende productos por internet.</p>
+</div>
+
+<div class="card">
+<h3>📱 Responsive</h3>
+<p>Compatible con celular y computadora.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Diseño Premium</h3>
+<p>Estilo moderno y tecnológico.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">PRECIOS</h2>
+
+<div class="grid">
+<div class="card">
+<h3>BÁSICA</h3>
+<div class="price">$1,500</div>
+<p>Ideal para pequeños negocios.</p>
+</div>
+
+<div class="card">
+<h3>PROFESIONAL</h3>
+<div class="price">$3,000</div>
+<p>Diseño premium y moderno.</p>
+</div>
+
+<div class="card">
+<h3>TIENDA ONLINE</h3>
+<div class="price">$5,000+</div>
+<p>Catálogo y ventas online.</p>
+</div>
+</div>
+</section>
+
+<section class="contact">
+<h2 class="title">¿LISTO PARA TU PÁGINA WEB?</h2>
+<p>Contáctame y cotiza tu proyecto.</p>
+<a href="#" class="btn">ENVIAR MENSAJE</a>
+</section>
+
+<footer>
+© 2026 NexWeb Studio
+</footer>
+
+</body>
+</html>
